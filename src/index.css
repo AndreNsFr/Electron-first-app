@@ -1,0 +1,14 @@
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif;
+  margin: auto;
+  max-width: 38rem;
+  padding: 2rem;
+
+    /* CRITICAL: Ativa o recurso de arrastar a janela por essa div */
+  -webkit-app-region: drag;
+  
+  /* Garante que o texto não seja selecionado ao arrastar */
+  user-select: none; 
+}
